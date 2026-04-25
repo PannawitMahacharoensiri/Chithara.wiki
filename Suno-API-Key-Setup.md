@@ -9,4 +9,4 @@
 <img width="335" height="302" alt="SUNO key 5" src="https://github.com/user-attachments/assets/18564379-33a0-4f47-92a1-c0c5fca90f47" /> <br>
 ### 6. Click “Copy” to copy your API key
 <img width="700" height="240" alt="SUNO key 6" src="https://github.com/user-attachments/assets/8a39253c-6704-40e7-9b7d-2ecd94a6b961" /> <br>
-### 7. Finally, paste your API key into the .env file
+### 7. Finally, paste your API key into the .env file from the "**Basic setup instructions Step 4**"
